@@ -1,2 +1,15 @@
-# Bank-Account-Fraud-Neurl-Kaggle-Project
-End-to-end fraud detection on 1M bank account applications (1.1% fraud). Built stratified ML pipelines (XGBoost, PR-AUC 0.179), a 0-999 risk score sheet, approval vs. fraud-catch analysis, drift monitoring, and explainable fraud rulesets compared against the model. Python, scikit-learn, XGBoost.
+# Bank Account Fraud Detection: ML Pipeline, Risk Scorecard & Fraud Rulesets
+
+An end-to-end fraud-detection case study on 1,000,000 online bank-account applications (NeurIPS 2022 *Bank Account Fraud* dataset).
+
+**What this notebook covers**
+
+| Section | What happens |
+|---|---|
+| 1. Data understanding | Fraud rate overall, by month, device OS and session length; feature engineering decisions |
+| 2. Modelling | Stratified splits, a shared preprocessing pipeline, 4 learners (baseline → harsher → tree models), cross-validation, XGBoost tuning, and a **risk score sheet** |
+| 3. Model comparison ("ML Ops") | PR-AUC / ROC-AUC, approval-vs-fraud-catch map, calibration, threshold stability, age analysis, fraud-rate and feature-drift monitoring |
+| 4. Production design | Ghost mode → staged A/B rollout → retraining and promotion |
+| 5. Fraud rulesets | Transparent business rules built from raw application attributes, with accept/reject counts and a head-to-head against the model |
+
+**Tech stack:** Python, pandas, NumPy, scikit-learn, XGBoost, matplotlib, seaborn
